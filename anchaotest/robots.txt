@@ -1,4 +1,8 @@
+# 不允许将 MyDSoBig / anchaotest / index.html 用于ai训练用途
+# MyDSoBig / anchaotest / index.html is not allowed to be used for ai training purposes
+
 User-agent: *
+Content-Signal: search=yes,ai-train=no,use=reference
 Disallow: 
 Allow: /
 
