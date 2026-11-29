@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: 
+Allow: /
+
+Sitemap: https://jiba1145141919.github.io/MyDSoBig/anchaotest/sitemap.txt
