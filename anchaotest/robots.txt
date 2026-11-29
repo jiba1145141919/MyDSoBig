@@ -2,4 +2,8 @@ User-agent: *
 Disallow: 
 Allow: /
 
+User-agent: __usage_ai-training
+Disallow: /
+Allow: 
+
 Sitemap: https://jiba1145141919.github.io/MyDSoBig/anchaotest/sitemap.txt
